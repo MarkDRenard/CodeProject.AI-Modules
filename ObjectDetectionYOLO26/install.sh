@@ -27,7 +27,7 @@ if [ "$moduleInstallErrors" = "" ] && [ "$edgeDevice" = "Jetson" ]; then
     installAptPackages "python3-pip libjpeg-dev libopenblas-dev libopenmpi-dev libomp-dev zlib1g-dev"
     
     # Dependencies (Python packages).
-    installPythonPackagesByName "future wheel mock testresources setuptools==75.8.0"
+    installPythonPackagesByName "future wheel mock testresources setuptools==84.0.0"
 
     # Ultralytics will install
     install_torch=true

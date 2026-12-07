@@ -8,7 +8,7 @@
 --extra-index-url https://download.pytorch.org/whl/cu124
 
 # Core System Utilities
-setuptools==84.0.0
+setuptools==84.2.1
 packaging==24.2
 
 # The Speed Foundation (Matrix & Array Computations)
@@ -23,8 +23,8 @@ opencv-python==4.11.0.86
 pillow==11.1.0
 
 # Deep Learning Framework & Model Management
-ultralytics==8.4.184
-ultralytics-thop==2.1.6
+ultralytics==8.4.220
+ultralytics-thop==2.2.5
 
 # Networking & Pipeline Utilities
 urllib3==2.8.0
@@ -32,7 +32,7 @@ requests==2.32.3
 scipy==1.15.1
 psutil==6.1.1
 filelock==3.17.0
-typing-extensions==4.12.2
+typing-extensions==4.16.0
 networkx==3.4.2
 jinja2==3.1.5
 sympy==1.13.1
